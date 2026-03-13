@@ -1,0 +1,35 @@
+# Saídas geradas pelo extrator
+*.xlsx
+*.csv
+po_itens_*.txt
+
+# Exceção: arquivos de projeto que são .txt
+!requirements.txt
+
+# Cache de CSVs do governo (baixados automaticamente, ~48 MB)
+csv_cache/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Ambiente
+.env
+.env.local
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE / editores
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
